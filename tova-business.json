@@ -1,0 +1,68 @@
+{
+  "schema": 1,
+  "source": "tova-explore",
+  "generatedAt": "2026-12-02T21:21:15.318Z",
+  "slug": "burgersandbeersinc",
+  "name": "Burgers and Beers Inc.",
+  "city": "Christchurch",
+  "industry": {
+    "label": "Takeaways",
+    "niche": "takeaways",
+    "group": "Food & hospitality"
+  },
+  "contact": {
+    "phone": "+6433543336",
+    "email": "hq@burgersandbeersinc.co.nz",
+    "address": "478 Cranford St, Christchurch"
+  },
+  "social": {
+    "facebook": "https://www.facebook.com/523382994740869"
+  },
+  "about": {
+    "overview": "At Burgers and Beers Inc all the burgers use fresh local meat, fresh local veggies and our own home-made sauces. Our beef burgers are 140gm all-meat patties made from 100% Angus beef.",
+    "services": [
+      "Locations",
+      "Opening Hours"
+    ]
+  },
+  "before": {
+    "url": "http://www.burgersandbeersinc.co.nz",
+    "domain": "burgersandbeersinc.co.nz",
+    "finalUrl": "https://www.burgersandbeersinc.co.nz/",
+    "title": "Christchurch Burger Restaurant, Burgers and Beers Inc, Restaurants in Christchurch NZ",
+    "pages": 14,
+    "score": 54,
+    "assessedAt": "2026-12-02T09:09:54.314Z",
+    "issues": [
+      {
+        "id": "no-viewport",
+        "title": "Not mobile-friendly",
+        "evidence": "The page has no responsive viewport tag, so phones show a shrunken desktop layout."
+      },
+      {
+        "id": "no-contact-path",
+        "title": "No easy way to get in touch",
+        "evidence": "No tap-to-call link and no enquiry form on the homepage."
+      },
+      {
+        "id": "img-alt",
+        "title": "Images missing descriptions",
+        "evidence": "6 of 6 images have no alt text (accessibility and SEO)."
+      },
+      {
+        "id": "no-schema",
+        "title": "No local-business search markup",
+        "evidence": "No structured data, so Google has less to show for the business."
+      }
+    ],
+    "screenshot": "screenshots/before-desktop.jpg"
+  },
+  "ours": {
+    "pagesUrl": "https://tova-studio.github.io/burgers-and-beers-inc/",
+    "repoUrl": "https://github.com/tova-studio/burgers-and-beers-inc",
+    "generator": "claude",
+    "accent": "#0000ff",
+    "screenshot": "screenshots/after-desktop.jpg",
+    "publishedAt": "2026-12-02T21:21:15.318Z"
+  }
+}
